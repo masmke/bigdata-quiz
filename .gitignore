@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Build outputs
+dist/
+release/
+
+# Variables de entorno — NUNCA subir al repo
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

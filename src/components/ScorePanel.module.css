@@ -1,0 +1,28 @@
+.panel { display: flex; flex-direction: column; gap: 8px; }
+
+.label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.bar {
+  height: 6px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+  display: flex;
+}
+.barPass    { background: var(--pass);    height: 100%; transition: width .4s; }
+.barPartial { background: var(--partial); height: 100%; transition: width .4s; }
+.barFail    { background: var(--fail);    height: 100%; transition: width .4s; }
+
+.rows { display: flex; flex-direction: column; gap: 4px; }
+.row { display: flex; align-items: center; gap: 6px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.rowLabel { font-size: 12px; color: var(--text-muted); flex: 1; }
+.rowValue { font-size: 12px; font-weight: 700; color: var(--text); }
+
+.pct { font-size: 11px; color: var(--text-muted); text-align: right; }

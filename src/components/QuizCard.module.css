@@ -1,0 +1,178 @@
+.card {
+  max-width: 860px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.topic {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid;
+  border-radius: 20px;
+  padding: 3px 12px;
+}
+
+.badge {
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 3px 10px;
+}
+.badgePass    { background: rgba(76,175,80,.2);  color: var(--pass); }
+.badgePartial { background: rgba(255,152,0,.2);  color: var(--partial); }
+.badgeFail    { background: rgba(244,67,54,.2);  color: var(--fail); }
+
+.counter { font-size: 13px; color: var(--text-muted); font-weight: 600; }
+
+.progressBar {
+  height: 4px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent2), var(--accent));
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.questionBox {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.qNumber {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+  padding-top: 2px;
+}
+.questionText {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.hint {
+  background: rgba(79,195,247,.08);
+  border: 1px solid rgba(79,195,247,.25);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.5;
+}
+.hintLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.hintBtn {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  font-size: 13px;
+  padding: 8px 16px;
+}
+
+.revealBtn {
+  background: linear-gradient(135deg, var(--accent2), var(--accent));
+  color: #fff;
+  font-size: 15px;
+  padding: 10px 28px;
+  border-radius: var(--radius-sm);
+}
+
+.rateSection { width: 100%; }
+.rateLabel {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.rateButtons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btnFail {
+  background: rgba(244,67,54,.15);
+  color: var(--fail);
+  border: 1px solid var(--fail);
+  flex: 1;
+  min-width: 140px;
+  font-size: 14px;
+  padding: 12px;
+}
+.btnPartial {
+  background: rgba(255,152,0,.15);
+  color: var(--partial);
+  border: 1px solid var(--partial);
+  flex: 1;
+  min-width: 140px;
+  font-size: 14px;
+  padding: 12px;
+}
+.btnPass {
+  background: rgba(76,175,80,.15);
+  color: var(--pass);
+  border: 1px solid var(--pass);
+  flex: 1;
+  min-width: 140px;
+  font-size: 14px;
+  padding: 12px;
+}
+
+.nav {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  margin-top: 4px;
+}
+.navBtn {
+  background: var(--border);
+  color: var(--text);
+  font-size: 13px;
+  padding: 7px 16px;
+  min-width: 110px;
+}
